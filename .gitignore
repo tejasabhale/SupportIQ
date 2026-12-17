@@ -1,0 +1,50 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build and Distribution
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Code Quality
+.ruff_cache/
+.mypy_cache/
+
+# IDE and Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+
+# Vector Database
+chroma_db/
+chroma_data/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini

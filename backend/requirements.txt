@@ -1,0 +1,23 @@
+
+# LangChain and LLM
+langchain
+langchain-core
+langchain-groq
+
+# Backend API
+fastapi
+uvicorn[standard]
+
+# Configuration and Validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# HTTP and Reliability
+httpx
+tenacity
+
+# Testing and Code Quality
+pytest
+pytest-asyncio
+ruff
