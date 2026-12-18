@@ -1,22 +1,6 @@
-
 from langchain_core.tools import tool
 
-
-# Temporary order data for learning
-ORDERS = {
-    "ORD001": {
-        "customer": "Rahul",
-        "status": "Shipped",
-        "product": "Laptop",
-        "estimated_delivery": "2026-12-20",
-    },
-    "ORD002": {
-        "customer": "Amit",
-        "status": "Delivered",
-        "product": "Headphones",
-        "estimated_delivery": "2026-12-15",
-    },
-}
+from backend.app.services.order_service import get_order_by_id
 
 
 @tool
@@ -26,7 +10,7 @@ def get_order_details(order_id: str) -> str:
     Use this tool when a customer asks about their order status.
     """
 
-    order = ORDERS.get(order_id)
+    order = get_order_by_id(order_id)
 
     if not order:
         return f"No order found with ID {order_id}."

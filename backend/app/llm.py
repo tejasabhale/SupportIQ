@@ -1,4 +1,3 @@
-
 from langchain_groq import ChatGroq
 
 from backend.app.config import settings
